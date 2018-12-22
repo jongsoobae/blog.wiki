@@ -3,7 +3,7 @@
 ####  javascript apply, call, bind 함수에 대해서 설명
 <details>
 <p>
-1. apply, call - this 를 변경해서 호출.
+1. apply, call - this 를 변경해서 호출.   
 ```javascript
 var a = {};
 function add_x(v) {
