@@ -1,4 +1,15 @@
+## ES6
+
 ## Javascript
+
+### Strict mode 에 대해서 설명.
+<details><p>
+
+- var 변수 생략 불가.
+- object, function delete 불가.
+- 예약어 변수 사용 불가.
+- eval 함수 사용 불가.
+</p></details>
 
 ###  javascript apply, call, bind 함수에 대해서 설명
 <details>
