@@ -1,6 +1,6 @@
 ## Javascript
 
-####  javascript apply, call, bind 함수에 대해서 설명
+###  javascript apply, call, bind 함수에 대해서 설명
 <details>
 <p>
 
@@ -28,9 +28,9 @@ Math.max.apply(null, a);
 </p>
 </details>
 
-#### 이벤트 루프, 호출스택, 클로저, 실행 컨텍스트
+### 이벤트 루프, 호출스택, 클로저, 실행 컨텍스트
 
-####  재귀와 tail recursion
+###  재귀와 tail recursion
 <details><p>
 
 ##### 피보나치 수열
@@ -44,7 +44,7 @@ Math.max.apply(null, a);
 </details>
 
 ## 웹 개발 전반
-#### SPA(Single Page Application) 을 위한 기술
+### SPA(Single Page Application) 을 위한 기술
 <details>
 <p>
 
@@ -55,7 +55,7 @@ Math.max.apply(null, a);
  ( pushState 메소드는 주소창의 URL을 변경하고 URL을 history entry로 추가하지만 요청하지는 않는다.)
 </p></details>
 
-####  자동 검색창 등의 구현 시 서버의 부담을 줄이는 방법 (debouncing)
+###  자동 검색창 등의 구현 시 서버의 부담을 줄이는 방법 (debouncing)
 <details><p>
 
 ```javascript
@@ -70,11 +70,11 @@ function search(keyword) {
 ```
 </p></details>
 
-#### 쿠키와 세션 을 이용한 로그인.
+### 쿠키와 세션 을 이용한 로그인.
 <details><p>
 </p></details>
 
-#### Http 상태 코드
+### Http 상태 코드
 <details><p>
 
 200 ok
@@ -85,13 +85,13 @@ function search(keyword) {
 </p></details>
 
 ## 웹 보안
-#### cors란?
+### cors란?
 <details><p>
 다른 도메인으로 script 를 이용한 호출을 하는 것을 브라우저가 막도록 되어있고,
 이것을 허용하는 규약.
 </p></details>
 
-#### csrf 란?
+### csrf 란?
 <details><p>
 
 서버 해킹 없이 취약점을 이용한 공격, 희생자의 권한을 도용하는 공격.  
