@@ -14,7 +14,7 @@ add_x.call(a, 1);
 a.x = 1;
 ```
 
-2. 함수를 빌리는데 사용.
+##### 함수를 빌리는데 사용.
 ```javascript
 Math.max(1, 2, 3);
 3
@@ -31,6 +31,8 @@ Math.max.apply(null, a);
 #### 이벤트 루프, 호출스택, 클로저, 실행 컨텍스트
 
 ####  재귀와 tail recursion
+<details><p>
+
 ##### 피보나치 수열
 - fibo(100) 일때 발생할 수 있는 현상. 호출횟수 엄청나게 큼.
 - 해결책 - memoization
@@ -38,20 +40,24 @@ Math.max.apply(null, a);
 ##### n 까지의 합
 - sum(10000000) 쯤 되면.. stack error 발생
 - 해결책 - tail call recursion
-
+</p>
+</details>
 
 ## 웹 개발 전반
 #### SPA(Single Page Application) 을 위한 기술
 <details>
 <p>
+
 1. link, form submit Spa 아님
 2. Ajax 방식 - History 관리 안됨
 3. Hash(#) 방식 - History 관리도 됨
 4. Push State 방식 - History 관리도 되고, SEO 도 됨
  ( pushState 메소드는 주소창의 URL을 변경하고 URL을 history entry로 추가하지만 요청하지는 않는다.)
- </p>
- </details>
+</p></details>
+
 ####  자동 검색창 등의 구현 시 서버의 부담을 줄이는 방법 (debouncing)
+<details><p>
+
 ```javascript
 var timer;
 function search(keyword) {
@@ -62,22 +68,33 @@ function search(keyword) {
 	}, 200);
 }
 ```
+</p></details>
 
-#### 쿠키와 세션
-- 인증 정보를 관리하는 방식
+#### 쿠키와 세션 을 이용한 로그인.
+<details><p>
+</p></details>
 
 #### Http 상태 코드
+<details><p>
+
 200 ok
 301 Moved Permanently
 400 Bad Request
 404 Not Found
 500 Internal server Error
+</p></details>
 
 ## 웹 보안
 #### cors란?
+<details><p>
 다른 도메인으로 script 를 이용한 호출을 하는 것을 브라우저가 막도록 되어있고,
 이것을 허용하는 규약.
+</p></details>
 
 #### csrf 란?
+<details><p>
+
 서버 해킹 없이 취약점을 이용한 공격, 희생자의 권한을 도용하는 공격.  
-누군가 로그인 되어있는 피시에 피싱사이트로 접속하도록 유도. 이때 피싱사이트 = csrf, 피싱사이트로 유도케한 방법은 xss 가 될 수 있다.
+누군가 로그인 되어있는 피시에 피싱사이트로 접속하도록 유도. 
+이때 피싱사이트 = csrf, 피싱사이트로 유도케한 방법은 xss 가 될 수 있다.
+</p></details>
