@@ -1,4 +1,11 @@
 ## ES6
+- default parameter
+- template literal `(back-ticked)
+- destructuring assignment
+- classes
+- modules
+- iterator, for-of
+- generator
 
 ## Javascript
 
