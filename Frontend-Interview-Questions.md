@@ -1,12 +1,3 @@
-## ES6
-- default parameter
-- template literal `(back-ticked)
-- destructuring assignment
-- classes
-- modules
-- iterator, for-of
-- generator
-
 ## Javascript
 
 #### Strict mode 에 대해서 설명.
@@ -116,3 +107,12 @@ function search(keyword) {
 누군가 로그인 되어있는 피시에 피싱사이트로 접속하도록 유도. 
 이때 피싱사이트 = csrf, 피싱사이트로 유도케한 방법은 xss 가 될 수 있다.
 </p></details>
+
+## ES6
+- default parameter
+- template literal `(back-ticked)
+- destructuring assignment
+- classes
+- modules
+- iterator, for-of
+- generator
