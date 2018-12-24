@@ -57,7 +57,7 @@ Math.max.apply(null, a);
 
 ##### 피보나치 수열
 - fibo(100) 일때 발생할 수 있는 현상. 호출횟수 엄청나게 큼.
-- 해결책 - memoization
+- 해결책 - memoization, 재귀 형태 단일 재귀로 변경.
 
 ##### n 까지의 합
 - sum(10000000) 쯤 되면.. stack error 발생
