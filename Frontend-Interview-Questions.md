@@ -99,11 +99,11 @@ function search(keyword) {
 #### Http 상태 코드
 <details><p>
 
-200 ok
-301 Moved Permanently
-400 Bad Request
-404 Not Found
-500 Internal server Error
+200 ok  
+301 Moved Permanently  
+400 Bad Request  
+404 Not Found  
+500 Internal server Error  
 </p></details>
 
 ## 웹 보안
