@@ -42,3 +42,9 @@ swagger
 ### celery 를 사용할 때 주의할 점.
 
 ### 
+
+## Django
+
+### Django query cache 에 대해서 설명해보시오. exists() 활용에 대해서.
+
+### Migration 이란?
