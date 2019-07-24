@@ -43,7 +43,7 @@ swagger
 
 ### celery + rabbitmq
 - 워커가 한개인 상황
-  ```
+```
 apply_async(countdown=100) # A
 delay() # B
 ```
