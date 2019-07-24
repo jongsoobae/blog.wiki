@@ -42,7 +42,12 @@ swagger
 ### python decorator 와 closure 에 대해서 설명.
 
 ### celery + rabbitmq
-- 워커가 한개인 상황, apply_async(countdown=100) # A, delay() # B 를 실행하면 실제 실행순서는?  
+- 워커가 한개인 상황
+  ```
+apply_async(countdown=100) # A
+delay() # B
+```
+를 실행하면 실제 실행순서는?  
 - countdown=100 초로 task 실행후 워커가 죽었다가 10분후에 살아나면 해당 task 는 어떻게 될까?  
 
 ### 
