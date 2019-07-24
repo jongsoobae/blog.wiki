@@ -4,15 +4,17 @@
 스위치 혹은 방화벽등
 
 서버
-웹서버(nginx) -> wsgi -> framework -> DB
+웹서버(nginx) -> wsgi -> framework -> DB  
+uwsgi vs gunicorn  
 
 인증
-ID/PW, token
+ID/PW, token  
+token 방식, 특히 jwt 방식에 대해서 아는지. stateless 및 강점  
 
 모니터링
 로그 수집, dashboard
 
-문서화
+문서화 도구 사용경험
 swagger
 
 배포자동화
@@ -39,12 +41,25 @@ swagger
 
 ### python decorator 와 closure 에 대해서 설명.
 
-### celery 를 사용할 때 주의할 점.
+### celery + rabbitmq
+- 워커가 한개인 상황, apply_async(countdown=100) # A, delay() # B 를 실행하면 실제 실행순서는?  
+- countdown=100 초로 task 실행후 워커가 죽었다가 10분후에 살아나면 해당 task 는 어떻게 될까?  
 
 ### 
 
 ## Django
 
 ### Django query cache 에 대해서 설명해보시오. exists() 활용에 대해서.
+```
+def get_qs():
+  qs = Mod.objects.filter(**kwargs)
+  if qs:
+    print('exists!')
+    # print(qs)
+    # print(qs)
+```
+이 코드의 문제점을 설명해보시오. -> exists() 유도  
+두번째 주석의 케이스로 변경되면 코드를 어떻게 수정할 것인가? -> lazy evaluation 유도  
+두번씩 실행되면? -> 쿼리 한번만 나감(query cache)
 
 ### Migration 이란?
