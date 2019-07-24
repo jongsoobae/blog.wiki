@@ -63,3 +63,5 @@ def get_qs():
 두번씩 실행되면? -> 쿼리 한번만 나감(query cache)
 
 ### Migration 이란?
+
+### 
