@@ -114,7 +114,7 @@ mocking, freeze_time 등 현재시간을 모킹하는 내용이 나와야 함.
 
 #### GIL 의 단점에도 불구하고, django, flask 등 api 기반 개발이 활발한 이유는?
 <details>
-대부분의 api 들은 DB, FILE, requests등 I/O 요청이 많고 이는 GIL 과 관계가 없기 때문.  
+대부분의 api 들은 DB, FILE, requests등 I/O 요청이 많고 이는 GIL 과 관계가 없기 때문.<br />
 cpu bound job 은 다른 방법을 통해서 해결. (멀티 프로세스, asyncio, 셀러리 등)
 </details>
 
