@@ -101,4 +101,15 @@ mocking 답변이 나와야 함.
 mocking, freeze_time 등 현재시간을 모킹하는 내용이 나와야 함.
 </details>
 
+#### python GIL 에 대해서 설명해 보시오.
+<details>
+여러 쓰레드가 하나의 python object 에 동시에 접근 못하게 하는 것.
+</details>
+
+#### python GIL 의 장단점은?
+<details>
+장점: 개발이 쉽다.
+단점: 대답에 따라 자연스럽게 대화 유도.
+</details>
+
 #### 코루틴 및 asnyc 주제
