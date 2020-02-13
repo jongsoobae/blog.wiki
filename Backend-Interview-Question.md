@@ -1,14 +1,13 @@
-### python 으로 파일관리용 apiserver 를 만든다 가정하고, 어떻게 만들건지 최대한 많이 서술해 보시오.
+#### python 으로 파일관리용 apiserver 를 만든다 가정하고, 어떻게 만들건지 최대한 많이 서술해 보시오.
 
-서버
+서버  
 웹서버(nginx) -> wsgi -> framework -> DB  구조가 나와야 함.
-uwsgi vs gunicorn  
 
-인증
-ID/PW, token  
-token 방식, 특히 jwt 방식에 대해서 아는지. stateless 및 강점  
+인증  
+세션&쿠키 방식  vs  token 방식(jwt)  -> stateless 관련 이야기가 나와야 함.  
 
 배포 자동화는 어떻게?
+
 
 ### 일반
 #### ORM 과 query mapper 의 장단점을 논해보시오.
@@ -16,20 +15,12 @@ token 방식, 특히 jwt 방식에 대해서 아는지. stateless 및 강점
 #### unicode 와 utf-8 이 무엇인지 설명해보시오.
 
 #### dict 구조의 입력, 검색의 time complexity 질문.
-<details>
-
-O(1)
-</details>
+  O(1)
 #### O(1) 이 아닌경우를 설명.
-<details>
-
-collison 유도
-</details>
+  collison 유도
 #### collision 해소하기 위한 방법은?
-<details>
+  linked-list, 다음위치 다시 찾아가는 방법
 
-linked-list, 다음위치 다시 찾아가는 방법
-</details>
 
 ### python
 #### python 의 특별 메소드 중에 써본것을 설명해보시오.
@@ -48,14 +39,14 @@ linked-list, 다음위치 다시 찾아가는 방법
 
 #### python decorator 와 closure 에 대해서 설명.
 
-#### celery + rabbitmq
-- 워커가 한개인 상황
+
+### celery + rabbitmq
+#### 워커가 한개인 상황에 아래코드를 실행하면 실제 실행 순서는?
 ```
 apply_async(countdown=100) # A
 delay() # B
 ```
-를 실행하면 실제 실행순서는?  
-- countdown=100 초로 task 실행후 워커가 죽었다가 10분후에 살아나면 해당 task 는 어떻게 될까?  
+#### countdown=100 초로 task 실행후 워커가 죽었다가 10분후에 살아나면 해당 task 는 어떻게 될까?  
 
 
 ## Django
