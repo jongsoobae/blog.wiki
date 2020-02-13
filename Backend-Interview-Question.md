@@ -1,35 +1,42 @@
 ### python 으로 파일관리용 apiserver 를 만든다 가정하고, 어떻게 만들건지 최대한 많이 서술해 보시오.
 
-네트웍 대역
-스위치 혹은 방화벽등
-
 서버
-웹서버(nginx) -> wsgi -> framework -> DB  
+웹서버(nginx) -> wsgi -> framework -> DB  구조가 나와야 함.
 uwsgi vs gunicorn  
 
 인증
 ID/PW, token  
 token 방식, 특히 jwt 방식에 대해서 아는지. stateless 및 강점  
 
-모니터링
-로그 수집, dashboard
-
-문서화 도구 사용경험
-swagger
-
-배포자동화
+배포 자동화는 어떻게?
 
 ### 일반
 #### ORM 과 query mapper 의 장단점을 논해보시오.
 
 #### unicode 와 utf-8 이 무엇인지 설명해보시오.
 
+#### dict 구조의 입력, 검색의 time complexity 질문.
+<details>
+
+O(1)
+</details>
+#### O(1) 이 아닌경우를 설명.
+<details>
+
+collison 유도
+</details>
+#### collision 해소하기 위한 방법은?
+<details>
+
+linked-list, 다음위치 다시 찾아가는 방법
+</details>
+
 ### python
 #### python 의 특별 메소드 중에 써본것을 설명해보시오.
 
-#### python tuple, list 의 차이, 용도를 설명해 보시오.
+#### python tuple, list 의 차이, 용도를 설명해 보시오. python dict 의 키값으로 사용할 수 있는 데이터 타입을 나열해보시오.
 - immutable, mutable
-- hashable, unhashable
+- hashable, unhashable 
 
 #### python dict, set 의 차이, 용도를 설명해 보시오.
 - key - value, key only
@@ -60,11 +67,11 @@ def get_qs():
   if qs:
     print('exists!')
     # print(qs)
-    # print(qs)
+
 ```
 이 코드의 문제점을 설명해보시오. -> exists() 유도  
-두번째 주석의 케이스로 변경되면 코드를 어떻게 수정할 것인가? -> lazy evaluation 유도  
-두번씩 실행되면? -> 쿼리 한번만 나감(query cache)
+두번째 주석을 푼 케이스라면 변경되면 코드를 어떻게 수정할 것인가? -> lazy evaluation 유도  
+쿼리는 몇번 실행 되는가? (query cache)
 
 #### Migration 이란?
 
@@ -75,7 +82,7 @@ def get_qs():
 fib(3) 이 여러번 실행됨을 설명하고, 메모이즈(캐쉬)를 통해서 해결함을 설명해야함.
 </p></details>
 
-##### (메모이즈를 썼다면) `해당코드는 fib(2000) 쯤 되면 에러가 납니다.` 이유를 설명하고 고쳐보시오.
+##### (메모이즈를 썼다면) `해당코드는 fib(10000) 쯤 되면 에러가 납니다.` 이유를 설명하고 고쳐보시오.
 <details><p>
 
 tail recursion 및 스택관련 답이 나와야 함.
@@ -115,7 +122,7 @@ mocking, freeze_time 등 현재시간을 모킹하는 내용이 나와야 함.
 #### GIL 의 단점에도 불구하고, django, flask 등 api 기반 개발이 활발한 이유는?
 <details>
 대부분의 api 들은 DB, FILE, requests등 I/O 요청이 많고 이는 GIL 과 관계가 없기 때문.<br />
-cpu bound job 은 다른 방법을 통해서 해결. (멀티 프로세스, asyncio, 셀러리 등)
+cpu bound job 은 다른 방법을 통해서 해결. (멀티 프로세스, asyncio, 셀러리 등)<br />
 </details>
 
 #### 코루틴 및 asnyc 주제
