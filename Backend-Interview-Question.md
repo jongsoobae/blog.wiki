@@ -83,7 +83,7 @@ def fib2(n):
       c, p = p + c, c
   return c
 ```
-- tail recursion 을 사용하여 해결.
+- tail recursion 을 사용하여 해결. (Cpython 은 tail call optimization 을 지원하지 않아서 안됨)
 ```
 def fib3(n, prev, pprev):
     if n < 2:
