@@ -63,7 +63,7 @@ def get_qs():
 
 ```
 이 코드의 문제점을 설명해보시오. -> exists() 유도  
-두번째 주석을 푼 케이스라면 변경되면 코드를 어떻게 수정할 것인가? -> lazy evaluation 유도  
+주석을 푼 케이스에서는 코드를 어떻게 수정할 것인가? -> lazy evaluation 유도  
 쿼리는 몇번 실행 되는가? (query cache)
 
 #### Migration 이란?
