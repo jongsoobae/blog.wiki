@@ -85,7 +85,10 @@ def fib2(n):
 ```
 - tail recursion 을 사용하여 해결.
 ```
-
+def fib3(n, prev, pprev):
+    if n < 2:
+        return n + prev
+    return fib3(n - 1, prev + pprev, prev)  # 마지막 재귀호출 이후 아무것도 안하는 형태로 수정
 ```
 
 </p></details>
